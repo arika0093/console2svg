@@ -15,7 +15,7 @@
     "@astrojs/starlight": "^0.43.3",
     "@fontsource/jetbrains-mono": "^5.3.1",
     "astro": "^7.5.1",
-    "chokidar": "^6.0.0",
+    "chokidar": "^6.0.1",
     "starlight-github-alerts": "^0.5.0",
     "starlight-theme-nova": "^0.12.3",
     "starlight-versions": "^0.10.2"
